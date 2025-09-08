@@ -1,5 +1,5 @@
 # 💫 About Me:
-¡Hola! Soy un joven programador boliviano de 21 años, con una gran pasión por la tecnología y un deseo inquebrantable de aprender. Desde que descubrí el mundo de la programación, supe que quería dedicarme a crear soluciones innovadoras que marquen la diferencia.<br><br>Me encanta enfrentar nuevos desafíos y participar en proyectos diversos que me permitan crecer profesionalmente. Estoy siempre en busca de oportunidades para colaborar con otros y compartir ideas, porque creo que el trabajo en equipo es fundamental para alcanzar metas ambiciosas.<br><br>Mis habilidades abarcan desde el desarrollo de aplicaciones web hasta la programación de software, y estoy ansioso por expandir mis conocimientos en áreas como inteligencia artificial y desarrollo móvil. Mi objetivo es no solo sobresalir en lo que hago, sino también contribuir a construir un futuro más tecnológico y accesible.<br><br>Si buscas un colaborador entusiasta, con ganas de aprender y aportar, ¡no dudes en contactarme!<br><br>Espero que te guste y que te ayude a destacar en tu perfil. ¡Mucho éxito en tus proyectos!
+Me gusta EL PORNO 😊😊😊😊😊😊😊😊
 
 
 ## 🌐 Socials:
