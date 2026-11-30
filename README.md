@@ -1,21 +1,199 @@
-# 💫 About Me:
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/max.pawer.5011516/) 
+<img src="./assets/profile-banner.svg" alt="MaxPawer123 — Tecnología que conecta el campo con el futuro" width="100%"/>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MaxPawer&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MaxPawer&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MaxPawer&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![AgTech](https://img.shields.io/badge/AgTech-Innovación%20rural-15803D?style=flat-square)](#-proyectos-destacados)
+[![Software](https://img.shields.io/badge/Software-Web%20%26%20Móvil-2563EB?style=flat-square)](#-tecnologías-y-herramientas)
+[![Blockchain](https://img.shields.io/badge/Blockchain-Stellar%20%26%20Solana-7C3AED?style=flat-square)](#-proyectos-destacados)
+[![YouTube](https://img.shields.io/badge/Videos-Ver%20demostraciones-FF0000?style=flat-square&logo=youtube&logoColor=white)](#-videos-y-demostraciones)
 
----
-[![](https://visitcount.itsvg.in/api?id=MaxPawer&icon=0&color=0)](https://visitcount.itsvg.in)
+**🇧🇴 Bolivia · Desarrollo de software · Innovación agropecuaria**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
 
-<!---
-MaxPawer123/MaxPawer123 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 👋 Sobre mí | About me
+
+Soy un desarrollador interesado en conectar la informática con la agricultura y la agronomía. Exploro soluciones web y móviles, inteligencia artificial aplicada al campo y tecnologías blockchain para abordar desafíos del sector productivo.
+
+> Mi enfoque: comprender el problema, construir un prototipo, probarlo y mejorar la solución.
+
+**EN:** I build and explore software at the intersection of agriculture, mobile development, AI and blockchain, with a focus on practical challenges in Bolivia.
+
+| 🌱 AgTech | 🧠 Inteligencia artificial | ⛓️ Web3 |
+| --- | --- | --- |
+| Agricultura digital y herramientas para productores. | Diagnóstico asistido y apoyo a decisiones. | Trazabilidad, contratos inteligentes y aprendizaje Fintech. |
+
+## 🚀 Proyectos destacados
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌿 Jark'a Yapu
+Asistente agrícola Android offline-first con diagnóstico asistido de plagas, alertas climáticas, cuaderno de campo y reportes. Enfocado en la provincia Aroma, Bolivia.
+
+`Kotlin` · `Android` · `Gemini`
+
+[![Repositorio](https://img.shields.io/badge/Ver-código-15803D?style=flat-square&logo=github)](https://github.com/MaxPawer123/Jarcka-Yapu)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 Yapu Aroma
+Aplicación móvil para gestión de parcelas, cultivos y costos productivos, con arquitectura offline-first para contextos rurales.
+
+`React Native` · `Expo` · `SQLite`
+
+[![Repositorio](https://img.shields.io/badge/Ver-código-15803D?style=flat-square&logo=github)](https://github.com/MaxPawer123/Proyecto-YapuAroma-Movil)
+[![Video](https://img.shields.io/badge/Ver-video-FF0000?style=flat-square&logo=youtube)](https://youtu.be/j8GqMQWbbYE)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐄 GanadoChain
+Prototipo de remate ganadero con evaluación veterinaria, pujas e integración con contratos inteligentes de Stellar Testnet. Incluye datos de demostración.
+
+`Next.js` · `TypeScript` · `Soroban`
+
+[![Repositorio](https://img.shields.io/badge/Ver-código-15803D?style=flat-square&logo=github)](https://github.com/MaxPawer123/Proyecto-Ideathon)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌎 Cooperación Agropecuaria
+Plataforma de difusión del proyecto universitario de cooperación, transferencia de conocimiento y desarrollo productivo en Sica Sica y Patacamaya.
+
+`Next.js` · `React` · `Tailwind CSS`
+
+[![Repositorio](https://img.shields.io/badge/Ver-código-15803D?style=flat-square&logo=github)](https://github.com/MaxPawer123/Proyecto-Desarrollo-Productivo--Pagina-Web)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 Proyecto Stellar
+Práctica educativa de creación de cuentas, fondeo mediante Friendbot y apertura de líneas de confianza en Testnet, con KYC simulado.
+
+`JavaScript` · `Stellar SDK` · `Horizon`
+
+[![Repositorio](https://img.shields.io/badge/Ver-código-15803D?style=flat-square&logo=github)](https://github.com/MaxPawer123/Proyecto-Stellar)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 AgroConecta — Diseño web
+Prototipo de interfaz para explorar la experiencia de usuario de una solución de agricultura digital.
+
+`React` · `Vite` · `Figma`
+
+[![Repositorio](https://img.shields.io/badge/Ver-código-15803D?style=flat-square&logo=github)](https://github.com/MaxPawer123/AgroConectaAppDiseOWeb)
+[![Figma](https://img.shields.io/badge/Ver-diseño-555?style=flat-square&logo=figma)](https://www.figma.com/design/FWuxnyMgttRmZtajUloRxq/AgroConecta-App-Dise%C3%B1o-Web)
+
+</td>
+</tr>
+</table>
+
+Los proyectos son prototipos, herramientas de investigación o iniciativas en desarrollo según su respectivo repositorio. Las aplicaciones blockchain mencionadas utilizan redes de prueba.
+
+## 🎬 Videos y demostraciones
+
+Conoce el contexto de la cooperación agropecuaria y los videotutoriales de Yapu Aroma. Selecciona una miniatura para reproducir el video en YouTube.
+
+<table>
+<tr>
+<td width="34%" align="center">
+<a href="https://youtu.be/j8GqMQWbbYE"><img src="https://img.youtube.com/vi/j8GqMQWbbYE/hqdefault.jpg" alt="Presentación del proyecto de cooperación agropecuaria" width="100%"/></a>
+<br/><b>Presentación del proyecto</b><br/>
+<a href="https://youtu.be/j8GqMQWbbYE">▶ Ver video</a>
+</td>
+<td width="33%" align="center">
+<a href="https://youtube.com/shorts/KCSW5Yrjh_A"><img src="https://img.youtube.com/vi/KCSW5Yrjh_A/hqdefault.jpg" alt="Videotutorial 1 de Yapu Aroma" width="100%"/></a>
+<br/><b>Yapu Aroma · Tutorial 1</b><br/>
+<a href="https://youtube.com/shorts/KCSW5Yrjh_A">▶ Ver Short</a>
+</td>
+<td width="33%" align="center">
+<a href="https://youtube.com/shorts/Vc0Q782yOVw"><img src="https://img.youtube.com/vi/Vc0Q782yOVw/hqdefault.jpg" alt="Videotutorial 2 de Yapu Aroma" width="100%"/></a>
+<br/><b>Yapu Aroma · Tutorial 2</b><br/>
+<a href="https://youtube.com/shorts/Vc0Q782yOVw">▶ Ver Short</a>
+</td>
+</tr>
+</table>
+
+## 💻 Tecnologías y herramientas
+
+**Lenguajes**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Web y móvil**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend, datos y herramientas**
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+
+**Áreas de exploración**
+
+![Gemini](https://img.shields.io/badge/Gemini-IA%20aplicada-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Stellar](https://img.shields.io/badge/Stellar-Testnet-111827?style=flat-square&logo=stellar&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-Devnet-7C3AED?style=flat-square&logo=solana&logoColor=white)
+
+## 📚 Aprendizaje continuo
+
+- Desarrollo de aplicaciones agrícolas para contextos con conectividad limitada.
+- Prototipado de soluciones de IA para el apoyo al diagnóstico y la toma de decisiones.
+- Contratos inteligentes y tecnología financiera en redes de prueba.
+- Prácticas educativas Web3: [Registro de Ventas en Solana](https://github.com/MaxPawer123/Registro-Ventas-Solana-App), fork del material de WayLearnLatam.
+
+## 📊 Actividad en GitHub
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=MaxPawer123&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=16A34A&amp;icon_color=16A34A" alt="Estadísticas de GitHub de MaxPawer123" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxPawer123&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=16A34A" alt="Lenguajes más utilizados" width="40%"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=MaxPawer123&amp;theme=transparent&amp;hide_border=true&amp;ring=16A34A&amp;fire=16A34A&amp;currStreakLabel=16A34A" alt="Racha de contribuciones" width="70%"/>
+</div>
+
+Las tarjetas se generan mediante servicios externos y pueden no estar disponibles temporalmente. También puedes consultar mi [actividad directamente en GitHub](https://github.com/MaxPawer123?tab=overview).
+
+## 🤝 Conectemos | Let's connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-MaxPawer123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaxPawer123)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/max.pawer.5011516/)
+
+**Abierto a aprender, colaborar y explorar proyectos de AgTech, software, innovación y Web3.**
+
+[Explorar todos mis repositorios →](https://github.com/MaxPawer123?tab=repositories)
+
+*Ideas que nacen en el campo, soluciones que crecen con tecnología.*
+
+</div>
