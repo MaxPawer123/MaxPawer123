@@ -1,27 +1,61 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="MaxPawer123 — Tecnología que conecta el campo con el futuro" width="100%"/>
+<img src="./assets/profile-banner.svg" alt="MaxPawer123 — Informática, mención Seguridad de la Información, UMSA" width="100%"/>
 
+[![InfoSec](https://img.shields.io/badge/InfoSec-Seguridad%20de%20la%20Informaci%C3%B3n-0891B2?style=flat-square)](#-seguridad-de-la-información)
+[![UMSA](https://img.shields.io/badge/UMSA-Inform%C3%A1tica-1D4ED8?style=flat-square)](#-formación-académica)
 [![AgTech](https://img.shields.io/badge/AgTech-Innovación%20rural-15803D?style=flat-square)](#-proyectos-destacados)
 [![Software](https://img.shields.io/badge/Software-Web%20%26%20Móvil-2563EB?style=flat-square)](#-tecnologías-y-herramientas)
 [![Blockchain](https://img.shields.io/badge/Blockchain-Stellar%20%26%20Solana-7C3AED?style=flat-square)](#-proyectos-destacados)
 [![YouTube](https://img.shields.io/badge/Videos-Ver%20demostraciones-FF0000?style=flat-square&logo=youtube&logoColor=white)](#-videos-y-demostraciones)
 
-**🇧🇴 Bolivia · Desarrollo de software · Innovación agropecuaria**
+**🛡️ Informática · Mención Seguridad de la Información**  
+**🎓 Universidad Mayor de San Andrés (UMSA) · La Paz, Bolivia 🇧🇴**
 
 </div>
 
 ## 👋 Sobre mí | About me
 
-Soy un desarrollador interesado en conectar la informática con la agricultura y la agronomía. Exploro soluciones web y móviles, inteligencia artificial aplicada al campo y tecnologías blockchain para abordar desafíos del sector productivo.
+Mi formación es en la **Carrera de Informática, con mención en Seguridad de la Información, de la Universidad Mayor de San Andrés (UMSA)**. Mi interés principal es desarrollar sistemas seguros, proteger la información y aplicar la ciberseguridad desde el diseño de las soluciones.
 
-> Mi enfoque: comprender el problema, construir un prototipo, probarlo y mejorar la solución.
+También me apasiona conectar la informática con la agricultura y la agronomía mediante aplicaciones web y móviles, inteligencia artificial y blockchain. Busco desarrollar tecnología útil para el sector productivo sin descuidar la privacidad, la integridad de los datos ni la disponibilidad de los sistemas.
 
-**EN:** I build and explore software at the intersection of agriculture, mobile development, AI and blockchain, with a focus on practical challenges in Bolivia.
+> Mi enfoque: construir soluciones útiles, seguras y confiables desde el diseño.
+
+**EN:** My academic background is in Computer Science, with an Information Security specialization track at Universidad Mayor de San Andrés (UMSA), Bolivia. My interests include cybersecurity, secure software development, AgTech, AI and blockchain.
+
+## 🎓 Formación académica
+
+| Formación | Información |
+| --- | --- |
+| Universidad | Universidad Mayor de San Andrés (UMSA) |
+| Carrera | Informática |
+| Mención | Seguridad de la Información |
+| Ubicación | La Paz, Bolivia |
+
+## 🛡️ Seguridad de la Información
+
+Mi área de formación y principal enfoque profesional. Me interesa profundizar en:
+
+| Área de interés | Enfoque |
+| --- | --- |
+| AppSec | Desarrollo seguro, revisión de código y seguridad de aplicaciones web y móviles. |
+| DevSecOps | Integración de controles de seguridad en el ciclo de desarrollo de software. |
+| Protección de datos | Confidencialidad, integridad, disponibilidad y privacidad. |
+| Gestión de riesgos | Modelado de amenazas, evaluación de vulnerabilidades y controles preventivos. |
+| Seguridad blockchain | Revisión de contratos inteligentes, manejo seguro de claves y transacciones en redes de prueba. |
+| Ciberseguridad agrícola | Protección de aplicaciones y datos del sector agropecuario. |
+
+![Information Security](https://img.shields.io/badge/Information%20Security-0F766E?style=flat-square)
+![AppSec](https://img.shields.io/badge/AppSec-1D4ED8?style=flat-square)
+![DevSecOps](https://img.shields.io/badge/DevSecOps-334155?style=flat-square)
+![Privacy](https://img.shields.io/badge/Data%20Privacy-7C3AED?style=flat-square)
+
+### Áreas de aplicación
 
 | 🌱 AgTech | 🧠 Inteligencia artificial | ⛓️ Web3 |
 | --- | --- | --- |
-| Agricultura digital y herramientas para productores. | Diagnóstico asistido y apoyo a decisiones. | Trazabilidad, contratos inteligentes y aprendizaje Fintech. |
+| Agricultura digital y protección de datos productivos. | Diagnóstico asistido y uso responsable de datos. | Trazabilidad, contratos inteligentes y seguridad Fintech. |
 
 ## 🚀 Proyectos destacados
 
@@ -167,6 +201,8 @@ Conoce el contexto de la cooperación agropecuaria y los videotutoriales de Yapu
 
 ## 📚 Aprendizaje continuo
 
+- Seguridad de aplicaciones, modelado de amenazas y prácticas DevSecOps.
+- Protección de credenciales, control de acceso y gestión de vulnerabilidades en proyectos propios o autorizados.
 - Desarrollo de aplicaciones agrícolas para contextos con conectividad limitada.
 - Prototipado de soluciones de IA para el apoyo al diagnóstico y la toma de decisiones.
 - Contratos inteligentes y tecnología financiera en redes de prueba.
@@ -190,10 +226,10 @@ Las tarjetas se generan mediante servicios externos y pueden no estar disponible
 [![GitHub](https://img.shields.io/badge/GitHub-MaxPawer123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaxPawer123)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/max.pawer.5011516/)
 
-**Abierto a aprender, colaborar y explorar proyectos de AgTech, software, innovación y Web3.**
+**Abierto a aprender y colaborar en Seguridad de la Información, ciberseguridad, desarrollo seguro, AgTech, IA y Web3.**
 
 [Explorar todos mis repositorios →](https://github.com/MaxPawer123?tab=repositories)
 
-*Ideas que nacen en el campo, soluciones que crecen con tecnología.*
+*Innovación con propósito. Seguridad desde el diseño.*
 
 </div>
